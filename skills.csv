@@ -1,0 +1,95 @@
+skill,category
+Python,Programming
+Java,Programming
+JavaScript,Programming
+TypeScript,Programming
+C++,Programming
+C#,Programming
+Go,Programming
+Rust,Programming
+Ruby,Programming
+PHP,Programming
+Swift,Programming
+Kotlin,Programming
+R,Programming
+Scala,Programming
+MATLAB,Programming
+SQL,Database
+MySQL,Database
+PostgreSQL,Database
+MongoDB,Database
+Redis,Database
+Cassandra,Database
+Oracle,Database
+SQLite,Database
+DynamoDB,Database
+Elasticsearch,Database
+Machine Learning,AI/ML
+Deep Learning,AI/ML
+Natural Language Processing,AI/ML
+NLP,AI/ML
+Computer Vision,AI/ML
+TensorFlow,AI/ML
+PyTorch,AI/ML
+Keras,AI/ML
+Scikit-learn,AI/ML
+Pandas,AI/ML
+NumPy,AI/ML
+OpenCV,AI/ML
+Hugging Face,AI/ML
+LangChain,AI/ML
+Transformers,AI/ML
+Data Science,Data
+Data Analysis,Data
+Data Engineering,Data
+Data Visualization,Data
+Power BI,Data
+Tableau,Data
+Matplotlib,Data
+Seaborn,Data
+Plotly,Data
+Excel,Data
+Statistics,Data
+AWS,Cloud
+Azure,Cloud
+GCP,Cloud
+Google Cloud,Cloud
+Docker,DevOps
+Kubernetes,DevOps
+Jenkins,DevOps
+CI/CD,DevOps
+Terraform,DevOps
+Ansible,DevOps
+Git,DevOps
+GitHub,DevOps
+GitLab,DevOps
+Linux,DevOps
+Bash,DevOps
+Shell Scripting,DevOps
+React,Frontend
+Angular,Frontend
+Vue.js,Frontend
+Next.js,Frontend
+HTML,Frontend
+CSS,Frontend
+Tailwind CSS,Frontend
+Bootstrap,Frontend
+Redux,Frontend
+GraphQL,Frontend
+REST API,Backend
+Flask,Backend
+Django,Backend
+FastAPI,Backend
+Spring Boot,Backend
+Node.js,Backend
+Express.js,Backend
+Microservices,Backend
+API Development,Backend
+Agile,Methodology
+Scrum,Methodology
+Jira,Methodology
+Communication,Soft Skills
+Leadership,Soft Skills
+Problem Solving,Soft Skills
+Teamwork,Soft Skills
+Project Management,Soft Skills
